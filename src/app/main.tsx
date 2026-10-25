@@ -28,6 +28,16 @@ const listItemVariants = {
 export default function Main() {
   const projects = [
     {
+      title: "삼성전자 SOAR 보안 운영 솔루션",
+      descriptions: [
+        "임직원 계정 유출 관리 및 보안 업무 자동화 솔루션 개발",
+        "Knox Email, VirusTotal, Google GTI, S2W 연동을 통한 보안 업무 자동화",
+        "보안 운영자가 작성한 SPL 쿼리를 Splunk에서 실행하고 결과 데이터를 처리하는 Python 백엔드 개발",
+        "React 기반 관리자 사이트 개발·운영 및 보안 관제 그래프·시스템 알림 기능 구현",
+      ],
+      languages: ["React", "Python"],
+    },
+    {
       title: "Gamemarket (외주 프로젝트)",
       link: "https://gamemarket.kr",
       descriptions: [
@@ -196,13 +206,17 @@ export default function Main() {
                 <div className="flex flex-col">
                   <div>
                     <div className="md:inline-block md:mr-sm md:mb-0 mb-sm">
-                      <a
-                        className="text-xl hover:underline underline-offset-[6px]"
-                        href={item.link}
-                        target="_blank"
-                      >
-                        {item.title}
-                      </a>
+                      {item.link ? (
+                        <a
+                          className="text-xl hover:underline underline-offset-[6px]"
+                          href={item.link}
+                          target="_blank"
+                        >
+                          {item.title}
+                        </a>
+                      ) : (
+                        <span className="text-xl">{item.title}</span>
+                      )}
                     </div>
                     {item.languages.map((lang, _index) => (
                       <span
