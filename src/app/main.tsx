@@ -38,6 +38,35 @@ export default function Main() {
       languages: ["React", "Python"],
     },
     {
+      title: "제이엠테크 경영관리 ERP",
+      link: "https://www.jmtech.asia",
+      descriptions: [
+        "경영관리 ERP 프로젝트를 직접 수주하고 개발",
+        "견적서 관리 및 웹 엑셀 기능 구현",
+        "전자세금계산서 처리를 위한 국세청 홈택스 연동",
+      ],
+      languages: ["웹 엑셀", "홈택스 연동"],
+    },
+    {
+      title: "(주)예준산업 건물관리 운영 플랫폼",
+      link: "https://www.otstrust.com",
+      descriptions: [
+        "RS-485 기반 Modbus 통신으로 건물 설비와 운영 플랫폼 연동",
+        "라즈베리파이와 LoRaWAN 무선 통신을 활용한 IoT 연동",
+        "온·습도 센서와 수위 센서 연동 범위 확장 중",
+      ],
+      languages: ["IoT", "RS-485", "Modbus", "Raspberry Pi", "LoRaWAN"],
+    },
+    {
+      title: "남산 호텔 객실 관리 ERP",
+      link: "https://air-front-black.vercel.app/?room=301",
+      descriptions: [
+        "Next.js와 MongoDB를 활용한 호텔 객실 관리 ERP 개발",
+        "Node.js 기반 백엔드 구현",
+      ],
+      languages: ["Next.js", "MongoDB", "Node.js"],
+    },
+    {
       title: "Gamemarket (외주 프로젝트)",
       link: "https://gamemarket.kr",
       descriptions: [
