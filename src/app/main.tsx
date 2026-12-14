@@ -35,7 +35,7 @@ export default function Main() {
         "보안 운영자가 작성한 SPL 쿼리를 Splunk에서 실행하고 결과 데이터를 처리하는 Python 백엔드 개발",
         "React 기반 관리자 사이트 개발·운영 및 보안 관제 그래프·시스템 알림 기능 구현",
       ],
-      languages: ["React", "Python"],
+      languages: ["React", "Python", "Linux", "Docker", "FortiSOAR"],
     },
     {
       title: "제이엠테크 경영관리 ERP",
