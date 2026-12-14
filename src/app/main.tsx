@@ -28,6 +28,15 @@ const listItemVariants = {
 export default function Main() {
   const projects = [
     {
+      title: "Tesdrive for Tesla",
+      link: "https://apps.apple.com/kr/app/tesdrive-for-tesla/id6812965166",
+      descriptions: [
+        "장XX 개발자와 Tesla 차량용 주행 대시보드·내비게이션 앱 공동 개발",
+        "개발 당시 최신 버전의 React Native로 iOS 앱 구현 및 Tesla API 연동",
+      ],
+      languages: ["React Native", "Tesla API"],
+    },
+    {
       title: "삼성전자 SOAR 보안 운영 솔루션",
       descriptions: [
         "임직원 계정 유출 관리 및 보안 업무 자동화 솔루션 개발",
