@@ -28,15 +28,6 @@ const listItemVariants = {
 export default function Main() {
   const projects = [
     {
-      title: "Tesdrive for Tesla",
-      link: "https://apps.apple.com/kr/app/tesdrive-for-tesla/id6812965166",
-      descriptions: [
-        "장XX 개발자와 Tesla 차량용 주행 대시보드·내비게이션 앱 공동 개발",
-        "개발 당시 최신 버전의 React Native로 iOS 앱 구현 및 Tesla API 연동",
-      ],
-      languages: ["React Native", "Tesla API"],
-    },
-    {
       title: "삼성전자 SOAR 보안 운영 솔루션",
       descriptions: [
         "임직원 계정 유출 관리 및 보안 업무 자동화 솔루션 개발",
@@ -47,6 +38,16 @@ export default function Main() {
       languages: ["React", "Python", "Linux", "Docker", "FortiSOAR"],
     },
     {
+      title: "(주)예준산업 건물관리 운영 플랫폼",
+      link: "http://otstrust.com/?test=1",
+      descriptions: [
+        "RS-485 기반 Modbus 통신으로 건물 설비와 운영 플랫폼 연동",
+        "라즈베리파이와 LoRaWAN 무선 통신을 활용한 IoT 연동",
+        "온·습도 센서와 수위 센서 연동 범위 확장 중",
+      ],
+      languages: ["IoT", "RS-485", "Modbus", "Raspberry Pi", "LoRaWAN", "Docker", "MySQL"],
+    },
+    {
       title: "제이엠테크 경영관리 ERP",
       link: "https://www.jmtech.asia",
       descriptions: [
@@ -55,16 +56,6 @@ export default function Main() {
         "전자세금계산서 처리를 위한 국세청 홈택스 연동",
       ],
       languages: ["웹 엑셀", "홈택스 연동"],
-    },
-    {
-      title: "(주)예준산업 건물관리 운영 플랫폼",
-      link: "https://www.otstrust.com",
-      descriptions: [
-        "RS-485 기반 Modbus 통신으로 건물 설비와 운영 플랫폼 연동",
-        "라즈베리파이와 LoRaWAN 무선 통신을 활용한 IoT 연동",
-        "온·습도 센서와 수위 센서 연동 범위 확장 중",
-      ],
-      languages: ["IoT", "RS-485", "Modbus", "Raspberry Pi", "LoRaWAN"],
     },
     {
       title: "남산 호텔 객실 관리 ERP",
