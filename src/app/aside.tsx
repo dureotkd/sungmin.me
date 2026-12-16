@@ -2,6 +2,7 @@ import Image from "next/image";
 import { CiMobile3 } from "react-icons/ci";
 import { IoLocationOutline } from "react-icons/io5";
 import { MdAlternateEmail } from "react-icons/md";
+import { SiGithub, SiNotion } from "react-icons/si";
 
 function aside() {
   return (
@@ -43,6 +44,24 @@ function aside() {
                 010-5653-9944
               </a>
             </div>
+            <a
+              className="mt-sm flex items-center gap-2 text-silver200 hover:underline underline-offset-4"
+              href="https://happy-kevin.notion.site/1942324c608d4bf491163a37c3a84ad0?source=copy_link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <SiNotion size={18} aria-hidden="true" />
+              엔지니어링 위키
+            </a>
+            <a
+              className="mt-sm flex items-center gap-2 text-silver200 hover:underline underline-offset-4"
+              href="https://github.com/dureotkd"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <SiGithub size={18} aria-hidden="true" />
+              깃허브
+            </a>
             <div className="mt-sm flex items-center text-silver200">
               <MdAlternateEmail size={18} />
               <a className="ml-sm text-silver200" href="#">
